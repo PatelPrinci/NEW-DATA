@@ -1,0 +1,19 @@
+protocol,phase,average_ma_dau, type
+GMX,active,1196.6515444015442, incentive
+GMX,post,1094.2367906066536,incentive
+GMX,pre_incentive,1454.1080012957564, incentive
+MUX_protocol,active,346.3301158301159, incentive
+MUX_protocol,post,112.7172211350293, incentive
+MUX_protocol,pre_incentive,236.20999352121794, incentive
+Vertex,active,448.1795945945946, incentive
+Vertex,post,370.7634246575343, incentive
+Vertex,pre_incentive,264.02170068027226, incentive
+Apollox,active,15.110038610038613, non-incentive
+Apollox,post,54.41389432485326, non-incentive
+Apollox,pre_incentive,24.048960429242126, non-incentive
+HMX,active,120.4054054054054, non-incentive
+HMX,post,104.10958904109589, non-incentive
+HMX,pre_incentive,123.88532338308454, non-incentive
+Vela-exchange,active,120.1969111969112, non-incentive
+Vela-exchange,post,78.93100097181734, non-incentive
+Vela-exchange,pre_incentive,118.69353505291006, non-incentive

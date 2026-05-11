@@ -1,0 +1,19 @@
+protocol,phase,transaction_count,type
+Rodeo,Pre-incentive Phase,40601,incentive
+Rodeo,Active Phase,19999,incentive
+Rodeo,Post-incentive Phase,7325,incentive
+StakeDAO,Active Phase,465,incentive
+StakeDAO,Post-incentive Phase,3859,incentive
+StakeDAO,Pre-incentive Phase,255,incentive
+Umami_Finance,Post-incentive Phase,2754,incentive
+Umami_Finance,Active Phase,1472,incentive
+Umami_Finance,Pre-incentive Phase,0,incentive
+Equilibria,Pre-incentive Phase,55622,incentive
+Equilibria,Active Phase,89683,non-incentive
+Equilibria,Post-incentive Phase,160580,non-incentive
+Wombex-Finance,Pre-incentive Phase,4816,non-incentive
+Wombex-Finance,Active Phase,1004,non-incentive
+Wombex-Finance,Post-incentive Phase,742,non-incentive
+Vaultka,Pre-incentive Phase,4683,non-incentive
+Vaultka,Active Phase,20691,non-incentive
+Vaultka,Post-incentive Phase,27583,non-incentive

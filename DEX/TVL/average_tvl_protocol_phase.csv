@@ -1,0 +1,19 @@
+protocol,phase,average_tvl,type
+Ramses,Pre-incentive,9833763.377605168,Incentive
+Ramses,Active-incentive,13076992.8005348,Incentive
+Ramses,Post-incentive,26588836.754849322,Incentive
+Camelot,Pre-incentive,67626028.74695994,Incentive
+Camelot,Active-incentive,118322321.70681046,Incentive
+Camelot,Post-incentive,106395386.6192717,Incentive
+Trader Joe,Pre-incentive,29546800.43866225,Incentive
+Trader Joe,Active-incentive,37535675.99516662,Incentive
+Trader Joe,Post-incentive,29424418.3723151,Incentive
+Curve Finance,Pre-incentive,49624206.672937065,Non-incentive
+Curve Finance,Active-incentive,72095114.20011307,Non-incentive
+Curve Finance,Post-incentive,102134668.68366605,Non-incentive
+Chronos,Pre-incentive,19105665.299687143,Non-incentive
+Chronos,Active-incentive,1271849.6663811486,Non-incentive
+Chronos,Post-incentive,413242.2158797279,Non-incentive
+Wombat Exchange,Pre-incentive,9094472.203229047,Non-incentive
+Wombat Exchange,Active-incentive,4871712.380900135,Non-incentive
+Wombat Exchange,Post-incentive,2163457.2043956467,Non-incentive

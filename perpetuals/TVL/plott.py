@@ -1,0 +1,103 @@
+import pandas as pd
+import plotly.graph_objects as go
+
+# List of protocols and their corresponding CSV file names
+protocols = [
+    "gmx",
+    "mux-protocol",
+    "vertex",
+    "apx-finance",
+    "hmx",
+    "vela-exchange"
+]
+
+# Initialize an empty figure
+fig = go.Figure()
+
+# Read each CSV file, calculate the 7-day moving average, and add traces to the figure
+for protocol in protocols:
+    # Load the CSV file
+    df = pd.read_csv(f'{protocol}_tvl_data.csv')
+    
+    # Ensure the 'date' column is of datetime type
+    df['date'] = pd.to_datetime(df['date'])
+    
+    # Sort the data by date
+    df = df.sort_values('date')
+    
+    # Calculate the 7-day moving average
+    df['7d_MA'] = df['totalLiquidityUSD'].rolling(window=7).mean()
+    
+    # Add a trace for the 7-day moving average
+    fig.add_trace(go.Scatter(
+        x=df['date'],
+        y=df['7d_MA'],
+        mode='lines',
+        name=f'{protocol.replace("-", " ").title()}'
+    ))
+
+# Add vertical lines for the start and end of the incentive period
+fig.add_vline(x='2023-11-01', line=dict(color='black', dash='dash'), name='Start of Incentive Period')
+fig.add_vline(x='2024-03-28', line=dict(color='black', dash='dash'), name='End of Incentive Period')
+
+# Add labels at the top of the graph for each section
+fig.add_annotation(
+    x='2023-08-15',  # Centered in the "Before Incentive" section
+    y=1.1,  # Slightly above the top of the graph
+    xref='x',
+    yref='paper',
+    showarrow=False,
+    text='Before Incentive',
+    font=dict(size=19, color='black',weight="bold")
+)
+
+fig.add_annotation(
+    x='2024-01-10',  # Centered in the "During Incentive" section
+    y=1.1,
+    xref='x',
+    yref='paper',
+    showarrow=False,
+    text='During Incentive',
+    font=dict(size=19, color='black',weight="bold")
+)
+
+fig.add_annotation(
+    x='2024-06-01',  # Centered in the "After Incentive" section
+    y=1.1,
+    xref='x',
+    yref='paper',
+    showarrow=False,
+    text='After Incentive',
+    font=dict(size=19, color='black',weight="bold")
+)
+
+# Update layout of the figure
+fig.update_layout(
+    title=dict(
+        text='Total Value Locked (TVL) Comparison of Incentivized and Non-Incentivized Protocols',
+        font=dict(size=26, family="Arial", color="black", weight='bold'),  # Title font settings
+        xanchor='center',  # Center the title horizontally
+        yanchor='top',  # Keep the title at the top
+        x=0.5  # Center position on the x-axis
+    ),
+  xaxis=dict(
+        title="Date",
+        title_font=dict(size=20, family='Arial, sans-serif', color='black'),
+        tickfont=dict(size=24, family='Arial, sans-serif', color='black'),
+
+    ),
+    yaxis=dict(
+        title="7-Day Moving Average of Total Value Locked",
+        title_font=dict(size=20, family='Arial, sans-serif', color='black'),
+        tickfont=dict(size=24, family='Arial, sans-serif', color='black'),
+    ),
+    legend_title='Protocol',
+    template='plotly_white',
+    margin=dict(t=200)  # Adjust top margin to make space for the labels
+)
+
+# Save the figure as an HTML file
+fig.write_html('index.html')
+
+# Show the figure
+fig.show()

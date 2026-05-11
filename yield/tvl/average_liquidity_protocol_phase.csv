@@ -1,0 +1,19 @@
+protocol,phase,average_liquidity,type
+Rodeo,Pre-incentive,1295448.34402517,Incentive
+Rodeo,Active-incentive,320845.7155412162,Incentive
+Rodeo,Post-incentive,91726.73039659862,Incentive
+Stake DAO,Pre-incentive,Not-Found,Incentive
+Stake DAO,Active-incentive,Not-Found,Incentive
+Stake DAO,Post-incentive,167060.885233125,Incentive
+Umami Finance,Pre-incentive,2655046.994831769,Incentive
+Umami Finance,Active-incentive,5904044.829700676,Incentive
+Umami Finance,Post-incentive,12272357.308178183,Incentive
+Equilibria,Pre-incentive,11123315.431551157,Non-incentive
+Equilibria,Active-incentive,16371457.733089125,Non-incentive
+Equilibria,Post-incentive,21943155.009258028,Non-incentive
+Vaultka,Pre-incentive,2719774.204424558,Non-incentive
+Vaultka,Active-incentive,26668983.40197561,Non-incentive
+Vaultka,Post-incentive,20979050.524456736,Non-incentive
+Wombex Finance,Pre-incentive,4698754.486741156,Non-incentive
+Wombex Finance,Active-incentive,609461.6301314865,Non-incentive
+Wombex Finance,Post-incentive,334435.0378673469,Non-incentive

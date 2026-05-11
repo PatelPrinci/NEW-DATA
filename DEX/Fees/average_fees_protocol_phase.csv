@@ -1,0 +1,16 @@
+protocol,phase,average_fees,type
+Camelot,Pre-incentive,1136.9531786617463,Incentive
+Camelot,Active-incentive,19792.067976209215,Incentive
+Camelot,Post-incentive,16636.238095238095,Incentive
+Ramses Exchange,Pre-incentive,1764.3764386457376,Incentive
+Ramses Exchange,Active-incentive,12294.123689274425,Incentive
+Ramses Exchange,Post-incentive,13123.836734693878,Incentive
+Trader Joe,Pre-incentive,2146.6324674709085,Incentive
+Trader Joe,Active-incentive,9832.96612069863,Incentive
+Trader Joe,Post-incentive,3058.181818181818,Incentive
+Curve Finance,Pre-incentive,875.9143187384767,Non-incentive
+Curve Finance,Active-incentive,1025.8172292389013,Non-incentive
+Curve Finance,Post-incentive,1438.7619047619048,Non-incentive
+Chronos,Pre-incentive,615.2836466427908,Non-incentive
+Chronos,Active-incentive,63.80665878804756,Non-incentive
+Chronos,Post-incentive,16.80952380952381,Non-incentive
